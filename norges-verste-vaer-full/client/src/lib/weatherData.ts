@@ -5,7 +5,7 @@
  * FREMTIDSSIKRING: For a oppdatere dashboardet med nye data,
  * erstatt kun denne filen. Designet endres ikke.
  *
- * Sist oppdatert: 22.12.2026 kl. 05:39
+ * Sist oppdatert: 22.12.2026 kl. 14:06
  * Periode sammenlagt: 21.12 - 22.12.2026 (2 dager)
  * Kilde: Frost API (frost.met.no), P1D + timesdata
  * ============================================================
@@ -17,7 +17,7 @@ export const META = {
   serieNavn: "Norges Verste Vaer",
   dagLabel: "Tirsdag 22.12.2026",
   sammenlagtLabel: "21.12 - 22.12.2026 (2 dager)",
-  datoOppdatert: "22.12.2026 kl. 05:39",
+  datoOppdatert: "22.12.2026 kl. 14:06",
   rapportVersjon: "v2.2 (norsk tid, live uke, ryddig arkiv, fikset uke/arkiv-logikk)",
   dagLabels: ["Man 21", "Tir 22"],
 };
@@ -25,19 +25,19 @@ export const META = {
 // ---- DAG-FOR-DAG EI PER FYLKE ----
 
 export const FYLKER_DAG_FOR_DAG = [
-  { navn: "Finnmark", dager: [36.3, 35.3], trend: "Stabilt - lite endring fra i gar" },
-  { navn: "Troms", dager: [31.2, 31.8], trend: "Stabilt - lite endring fra i gar" },
-  { navn: "Nordland", dager: [32.4, 30.4], trend: "Noe bedring (-2.0) - roligere forhold" },
-  { navn: "Oslo", dager: [27.0, 31.7], trend: "Noe forverring (+4.7) - ustabilt vaer fortsetter" },
-  { navn: "Trøndelag", dager: [27.6, 26.9], trend: "Stabilt - lite endring fra i gar" },
-  { navn: "Innlandet", dager: [27.0, 27.3], trend: "Stabilt - lite endring fra i gar" },
-  { navn: "Buskerud", dager: [26.3, 27.7], trend: "Stabilt - lite endring fra i gar" },
-  { navn: "Møre og Romsdal", dager: [27.8, 25.4], trend: "Noe bedring (-2.4) - roligere forhold" },
-  { navn: "Agder", dager: [27.3, 24.9], trend: "Noe bedring (-2.4) - roligere forhold" },
-  { navn: "Telemark", dager: [26.4, 25.0], trend: "Stabilt - lite endring fra i gar" },
-  { navn: "Vestland", dager: [27.3, 23.3], trend: "Noe bedring (-4.0) - roligere forhold" },
-  { navn: "Østfold", dager: [24.0, 21.2], trend: "Noe bedring (-2.8) - roligere forhold" },
-  { navn: "Rogaland", dager: [22.8, 21.6], trend: "Stabilt - lite endring fra i gar" },
+  { navn: "Finnmark", dager: [36.3, 37.1], trend: "Stabilt - lite endring fra i gar" },
+  { navn: "Nordland", dager: [32.4, 31.5], trend: "Stabilt - lite endring fra i gar" },
+  { navn: "Troms", dager: [31.2, 30.7], trend: "Stabilt - lite endring fra i gar" },
+  { navn: "Oslo", dager: [27.0, 31.4], trend: "Noe forverring (+4.4) - ustabilt vaer fortsetter" },
+  { navn: "Trøndelag", dager: [27.6, 29.1], trend: "Stabilt - lite endring fra i gar" },
+  { navn: "Møre og Romsdal", dager: [27.8, 28.4], trend: "Stabilt - lite endring fra i gar" },
+  { navn: "Agder", dager: [27.3, 28.6], trend: "Stabilt - lite endring fra i gar" },
+  { navn: "Buskerud", dager: [26.3, 29.5], trend: "Noe forverring (+3.2) - ustabilt vaer fortsetter" },
+  { navn: "Innlandet", dager: [27.0, 28.4], trend: "Stabilt - lite endring fra i gar" },
+  { navn: "Telemark", dager: [26.4, 28.4], trend: "Stabilt - lite endring fra i gar" },
+  { navn: "Vestland", dager: [27.3, 27.3], trend: "Stabilt - lite endring fra i gar" },
+  { navn: "Rogaland", dager: [22.8, 25.3], trend: "Noe forverring (+2.5) - ustabilt vaer fortsetter" },
+  { navn: "Østfold", dager: [24.0, 22.9], trend: "Stabilt - lite endring fra i gar" },
   { navn: "Vestfold", dager: [0.0, 0.0], trend: "Stabilt - lite endring fra i gar" },
   { navn: "Akershus", dager: [0.0, 0.0], trend: "Stabilt - lite endring fra i gar" },
 ];
@@ -45,19 +45,19 @@ export const FYLKER_DAG_FOR_DAG = [
 // ---- SAMMENLAGT ----
 
 export const FYLKER_SAMMENLAGT = [
-  { navn: "Finnmark", total: 71.6, iDag: 35.3, endringFraIGar: -1.0, plasseringEndring: 0 },
-  { navn: "Troms", total: 63.0, iDag: 31.8, endringFraIGar: 0.6, plasseringEndring: 1 },
-  { navn: "Nordland", total: 62.8, iDag: 30.4, endringFraIGar: -2.0, plasseringEndring: -1 },
-  { navn: "Oslo", total: 58.7, iDag: 31.7, endringFraIGar: 4.7, plasseringEndring: 5 },
-  { navn: "Trøndelag", total: 54.5, iDag: 26.9, endringFraIGar: -0.7, plasseringEndring: 0 },
-  { navn: "Innlandet", total: 54.3, iDag: 27.3, endringFraIGar: 0.3, plasseringEndring: 2 },
-  { navn: "Buskerud", total: 54.0, iDag: 27.7, endringFraIGar: 1.4, plasseringEndring: 4 },
-  { navn: "Møre og Romsdal", total: 53.2, iDag: 25.4, endringFraIGar: -2.4, plasseringEndring: -4 },
-  { navn: "Agder", total: 52.2, iDag: 24.9, endringFraIGar: -2.4, plasseringEndring: -2 },
-  { navn: "Telemark", total: 51.4, iDag: 25.0, endringFraIGar: -1.4, plasseringEndring: 0 },
-  { navn: "Vestland", total: 50.6, iDag: 23.3, endringFraIGar: -4.0, plasseringEndring: -5 },
-  { navn: "Østfold", total: 45.2, iDag: 21.2, endringFraIGar: -2.8, plasseringEndring: 0 },
-  { navn: "Rogaland", total: 44.4, iDag: 21.6, endringFraIGar: -1.2, plasseringEndring: 0 },
+  { navn: "Finnmark", total: 73.4, iDag: 37.1, endringFraIGar: 0.8, plasseringEndring: 0 },
+  { navn: "Nordland", total: 63.9, iDag: 31.5, endringFraIGar: -0.9, plasseringEndring: 0 },
+  { navn: "Troms", total: 61.9, iDag: 30.7, endringFraIGar: -0.5, plasseringEndring: 0 },
+  { navn: "Oslo", total: 58.4, iDag: 31.4, endringFraIGar: 4.4, plasseringEndring: 5 },
+  { navn: "Trøndelag", total: 56.7, iDag: 29.1, endringFraIGar: 1.5, plasseringEndring: 0 },
+  { navn: "Møre og Romsdal", total: 56.2, iDag: 28.4, endringFraIGar: 0.6, plasseringEndring: -2 },
+  { navn: "Agder", total: 55.9, iDag: 28.6, endringFraIGar: 1.3, plasseringEndring: 0 },
+  { navn: "Buskerud", total: 55.8, iDag: 29.5, endringFraIGar: 3.2, plasseringEndring: 3 },
+  { navn: "Innlandet", total: 55.4, iDag: 28.4, endringFraIGar: 1.4, plasseringEndring: -1 },
+  { navn: "Telemark", total: 54.8, iDag: 28.4, endringFraIGar: 2.0, plasseringEndring: 0 },
+  { navn: "Vestland", total: 54.6, iDag: 27.3, endringFraIGar: 0.0, plasseringEndring: -5 },
+  { navn: "Rogaland", total: 48.1, iDag: 25.3, endringFraIGar: 2.5, plasseringEndring: 1 },
+  { navn: "Østfold", total: 46.9, iDag: 22.9, endringFraIGar: -1.1, plasseringEndring: -1 },
   { navn: "Vestfold", total: 0.0, iDag: 0.0, endringFraIGar: 0.0, plasseringEndring: 0 },
   { navn: "Akershus", total: 0.0, iDag: 0.0, endringFraIGar: 0.0, plasseringEndring: 0 },
 ];
@@ -65,11 +65,11 @@ export const FYLKER_SAMMENLAGT = [
 // ---- TOPP 5 STASJONER TIRSDAG 22.12.2026 ----
 
 export const STASJONER_PERIODE = [
-  { navn: "MAJAVATN V", kommune: "GRANE", fylke: "Nordland", ei: 76.1, vindkast: 89.6, nedbor: 0, temp: -10.6, farevarsel: "oransje" },
-  { navn: "FOLGEFONNA SKISENTER TOPP", kommune: "ULLENSVANG", fylke: "Vestland", ei: 75.7, vindkast: 26.6, nedbor: 0, temp: -2.3, farevarsel: "oransje" },
-  { navn: "HASVIK - SLUSKFJELLET", kommune: "HASVIK", fylke: "Finnmark", ei: 65.7, vindkast: 26.3, nedbor: 0, temp: -0.1, farevarsel: "oransje" },
-  { navn: "E69 NORDKAPP", kommune: "NORDKAPP", fylke: "Finnmark", ei: 62.0, vindkast: 0, nedbor: 1.9, temp: 1.5, farevarsel: "oransje" },
-  { navn: "VARDØ RADIO", kommune: "VARDØ", fylke: "Finnmark", ei: 55.5, vindkast: 14.5, nedbor: 0.1, temp: 1.7, farevarsel: "gul" },
+  { navn: "FOLGEFONNA SKISENTER TOPP", kommune: "ULLENSVANG", fylke: "Vestland", ei: 74.4, vindkast: 26.6, nedbor: 0, temp: -3.0, farevarsel: "oransje" },
+  { navn: "E69 NORDKAPP", kommune: "NORDKAPP", fylke: "Finnmark", ei: 69.4, vindkast: 0, nedbor: 9.2, temp: 1.3, farevarsel: "oransje" },
+  { navn: "HASVIK - SLUSKFJELLET", kommune: "HASVIK", fylke: "Finnmark", ei: 64.0, vindkast: 26.3, nedbor: 0, temp: 0.7, farevarsel: "oransje" },
+  { navn: "HAMMERFEST LH - BOAZOVARRI", kommune: "HAMMERFEST", fylke: "Finnmark", ei: 62.1, vindkast: 27.4, nedbor: 0, temp: 0, farevarsel: "oransje" },
+  { navn: "MEHAMN LUFTHAVN", kommune: "GAMVIK", fylke: "Finnmark", ei: 61.6, vindkast: 22.2, nedbor: 0.7, temp: 2.0, farevarsel: "oransje" },
 ];
 
 // ---- UKENS TOPP 5 STASJONER (sammenlagt) ----
@@ -79,56 +79,56 @@ export const STASJONER_UKE = [
     navn: "VARDØ LUFTHAVN - DOMEN",
     kommune: "VARDØ",
     fylke: "Finnmark",
-    totalEi: 123.9,
+    totalEi: 123.7,
     gustMax: 26.9,
     precipTotal: 0,
     tempMin: 0,
-    dager: [68.8, 55.1, 0, 0, 0, 0, 0],
+    dager: [68.8, 54.9, 0, 0, 0, 0, 0],
     beskrivelse: "Ekstremt vaer sa langt denne uka med snitt 62 EI per dag. Toppdag Man med 68.8 EI. Kraftige vindkast opp til 26.9 m/s."
   },
   {
     navn: "HASVIK - SLUSKFJELLET",
     kommune: "HASVIK",
     fylke: "Finnmark",
-    totalEi: 119.6,
+    totalEi: 117.9,
     gustMax: 26.3,
     precipTotal: 0,
-    tempMin: -0.1,
-    dager: [53.9, 65.7, 0, 0, 0, 0, 0],
-    beskrivelse: "Jevnt darlig vaer sa langt denne uka med snitt 60 EI per dag. Toppdag Tir med 65.7 EI. Kraftige vindkast opp til 26.3 m/s."
+    tempMin: 0.7,
+    dager: [53.9, 64.0, 0, 0, 0, 0, 0],
+    beskrivelse: "Jevnt darlig vaer sa langt denne uka med snitt 59 EI per dag. Toppdag Tir med 64.0 EI. Kraftige vindkast opp til 26.3 m/s."
   },
   {
-    navn: "MAJAVATN V",
-    kommune: "GRANE",
-    fylke: "Nordland",
-    totalEi: 117.7,
-    gustMax: 89.6,
-    precipTotal: 1.8,
-    tempMin: -10.6,
-    dager: [41.6, 76.1, 0, 0, 0, 0, 0],
-    beskrivelse: "Jevnt darlig vaer sa langt denne uka med snitt 59 EI per dag. Toppdag Tir med 76.1 EI. Kraftige vindkast opp til 89.6 m/s. Bitende kulde ned til -10.6 grader C."
+    navn: "LAKSELV LH - NJEAIDDAN",
+    kommune: "PORSANGER",
+    fylke: "Finnmark",
+    totalEi: 112.6,
+    gustMax: 25.7,
+    precipTotal: 0,
+    tempMin: 0,
+    dager: [55.8, 56.8, 0, 0, 0, 0, 0],
+    beskrivelse: "Jevnt darlig vaer sa langt denne uka med snitt 56 EI per dag. Toppdag Tir med 56.8 EI. Kraftige vindkast opp til 25.7 m/s."
   },
   {
     navn: "FOLGEFONNA SKISENTER TOPP",
     kommune: "ULLENSVANG",
     fylke: "Vestland",
-    totalEi: 112.9,
+    totalEi: 111.6,
     gustMax: 26.6,
     precipTotal: 0,
-    tempMin: -2.3,
-    dager: [37.2, 75.7, 0, 0, 0, 0, 0],
-    beskrivelse: "Jevnt darlig vaer sa langt denne uka med snitt 56 EI per dag. Toppdag Tir med 75.7 EI. Kraftige vindkast opp til 26.6 m/s."
+    tempMin: -3.0,
+    dager: [37.2, 74.4, 0, 0, 0, 0, 0],
+    beskrivelse: "Jevnt darlig vaer sa langt denne uka med snitt 56 EI per dag. Toppdag Tir med 74.4 EI. Kraftige vindkast opp til 26.6 m/s."
   },
   {
-    navn: "KISTEFJELL",
-    kommune: "SENJA",
+    navn: "RIHPOJAVRI",
+    kommune: "STORFJORD",
     fylke: "Troms",
-    totalEi: 111.1,
-    gustMax: 21.4,
-    precipTotal: 0,
-    tempMin: -3.9,
-    dager: [55.7, 55.4, 0, 0, 0, 0, 0],
-    beskrivelse: "Jevnt darlig vaer sa langt denne uka med snitt 56 EI per dag. Toppdag Man med 55.7 EI."
+    totalEi: 110.6,
+    gustMax: 26.5,
+    precipTotal: 0.2,
+    tempMin: -1.8,
+    dager: [52.7, 57.9, 0, 0, 0, 0, 0],
+    beskrivelse: "Jevnt darlig vaer sa langt denne uka med snitt 55 EI per dag. Toppdag Tir med 57.9 EI. Kraftige vindkast opp til 26.5 m/s."
   },
 ];
 
@@ -137,7 +137,7 @@ export const STASJONER_UKE = [
 export const TRONSKIFTE = {
   aktiv: false,
   tittel: "FINNMARK LEDER!",
-  beskrivelse: "Finnmark leder sammenlagt med 71.6 poeng - 8.6 poeng foran Troms (63.0).",
+  beskrivelse: "Finnmark leder sammenlagt med 73.4 poeng - 9.5 poeng foran Nordland (63.9).",
   gammelLeder: "Finnmark",
   nyLeder: "Finnmark",
 };
@@ -146,9 +146,9 @@ export const TRONSKIFTE = {
 
 export const DAGENS_LEDER = {
   fylke: "Finnmark",
-  ei: 35.3,
-  temp: -0.1,
-  nedbor: 0,
+  ei: 37.1,
+  temp: 1.3,
+  nedbor: 9.2,
 };
 
 // ---- AKTUELL UKE / SIST FULLFORTE UKE ----
@@ -161,7 +161,7 @@ export const AKTUELL_UKE = {
   periode: "21.12 - 22.12.2026 (2 dager)",
   dagerRegistrert: 2,
   versteFylke: "Finnmark",
-  versteFylkeScore: 71.6,
+  versteFylkeScore: 73.4,
 };
 
 // ---- ARKIV (fullforte uker) ----
