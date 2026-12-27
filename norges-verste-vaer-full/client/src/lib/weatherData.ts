@@ -5,8 +5,8 @@
  * FREMTIDSSIKRING: For a oppdatere dashboardet med nye data,
  * erstatt kun denne filen. Designet endres ikke.
  *
- * Sist oppdatert: 26.12.2026 kl. 22:11
- * Periode sammenlagt: 21.12 - 26.12.2026 (6 dager)
+ * Sist oppdatert: 27.12.2026 kl. 04:07
+ * Periode sammenlagt: 21.12 - 27.12.2026 (7 dager)
  * Kilde: Frost API (frost.met.no), P1D + timesdata
  * ============================================================
  */
@@ -15,61 +15,61 @@
 
 export const META = {
   serieNavn: "Norges Verste Vaer",
-  dagLabel: "Lørdag 26.12.2026",
-  sammenlagtLabel: "21.12 - 26.12.2026 (6 dager)",
-  datoOppdatert: "26.12.2026 kl. 22:11",
+  dagLabel: "Søndag 27.12.2026",
+  sammenlagtLabel: "21.12 - 27.12.2026 (7 dager)",
+  datoOppdatert: "27.12.2026 kl. 04:07",
   rapportVersjon: "v2.2 (norsk tid, live uke, ryddig arkiv, fikset uke/arkiv-logikk)",
-  dagLabels: ["Man 21", "Tir 22", "Ons 23", "Tor 24", "Fre 25", "Lør 26"],
+  dagLabels: ["Man 21", "Tir 22", "Ons 23", "Tor 24", "Fre 25", "Lør 26", "Søn 27"],
 };
 
 // ---- DAG-FOR-DAG EI PER FYLKE ----
 
 export const FYLKER_DAG_FOR_DAG = [
-  { navn: "Finnmark", dager: [36.3, 37.0, 36.6, 33.3, 38.6, 31.9], trend: "Markant bedring (-6.7) - lavtrykket har passert" },
-  { navn: "Nordland", dager: [32.4, 30.9, 33.5, 29.6, 36.4, 34.2], trend: "Noe bedring (-2.2) - roligere forhold" },
-  { navn: "Oslo", dager: [27.0, 32.8, 32.7, 31.7, 32.8, 31.1], trend: "Stabilt - lite endring fra i gar" },
-  { navn: "Troms", dager: [31.2, 30.2, 30.6, 29.6, 31.6, 29.1], trend: "Noe bedring (-2.5) - roligere forhold" },
-  { navn: "Innlandet", dager: [27.0, 29.7, 31.2, 27.5, 30.8, 29.9], trend: "Stabilt - lite endring fra i gar" },
-  { navn: "Agder", dager: [27.3, 28.4, 29.7, 29.0, 28.1, 29.8], trend: "Stabilt - lite endring fra i gar" },
-  { navn: "Vestland", dager: [27.3, 27.7, 27.3, 25.3, 28.4, 32.2], trend: "Noe forverring (+3.8) - ustabilt vaer fortsetter" },
-  { navn: "Buskerud", dager: [26.3, 30.5, 29.1, 26.9, 27.6, 27.4], trend: "Stabilt - lite endring fra i gar" },
-  { navn: "Trøndelag", dager: [27.6, 27.8, 25.5, 24.0, 31.4, 27.8], trend: "Noe bedring (-3.6) - roligere forhold" },
-  { navn: "Telemark", dager: [26.4, 28.8, 28.1, 27.2, 26.2, 26.9], trend: "Stabilt - lite endring fra i gar" },
-  { navn: "Møre og Romsdal", dager: [27.8, 26.4, 24.5, 21.3, 27.8, 25.4], trend: "Noe bedring (-2.4) - roligere forhold" },
-  { navn: "Rogaland", dager: [22.8, 25.9, 26.0, 24.5, 24.0, 28.5], trend: "Noe forverring (+4.5) - ustabilt vaer fortsetter" },
-  { navn: "Østfold", dager: [24.0, 24.0, 25.8, 22.6, 25.7, 25.4], trend: "Stabilt - lite endring fra i gar" },
-  { navn: "Vestfold", dager: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], trend: "Stabilt - lite endring fra i gar" },
-  { navn: "Akershus", dager: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], trend: "Stabilt - lite endring fra i gar" },
+  { navn: "Finnmark", dager: [36.3, 37.0, 36.6, 33.3, 38.6, 31.9, 35.7], trend: "Noe forverring (+3.8) - ustabilt vaer fortsetter" },
+  { navn: "Nordland", dager: [32.4, 30.9, 33.5, 29.6, 36.4, 34.2, 30.2], trend: "Noe bedring (-4.0) - roligere forhold" },
+  { navn: "Oslo", dager: [27.0, 32.8, 32.7, 31.7, 32.8, 31.1, 30.3], trend: "Stabilt - lite endring fra i gar" },
+  { navn: "Troms", dager: [31.2, 30.2, 30.6, 29.6, 31.6, 29.1, 30.1], trend: "Stabilt - lite endring fra i gar" },
+  { navn: "Innlandet", dager: [27.0, 29.7, 31.2, 27.5, 30.8, 29.9, 27.5], trend: "Noe bedring (-2.4) - roligere forhold" },
+  { navn: "Agder", dager: [27.3, 28.4, 29.7, 29.0, 28.1, 29.8, 24.6], trend: "Markant bedring (-5.2) - lavtrykket har passert" },
+  { navn: "Vestland", dager: [27.3, 27.7, 27.3, 25.3, 28.4, 32.2, 26.4], trend: "Markant bedring (-5.8) - lavtrykket har passert" },
+  { navn: "Buskerud", dager: [26.3, 30.5, 29.1, 26.9, 27.6, 27.4, 25.1], trend: "Noe bedring (-2.3) - roligere forhold" },
+  { navn: "Trøndelag", dager: [27.6, 27.8, 25.5, 24.0, 31.4, 27.8, 27.7], trend: "Stabilt - lite endring fra i gar" },
+  { navn: "Telemark", dager: [26.4, 28.8, 28.1, 27.2, 26.2, 26.9, 23.6], trend: "Noe bedring (-3.3) - roligere forhold" },
+  { navn: "Møre og Romsdal", dager: [27.8, 26.4, 24.5, 21.3, 27.8, 25.4, 29.0], trend: "Noe forverring (+3.6) - ustabilt vaer fortsetter" },
+  { navn: "Rogaland", dager: [22.8, 25.9, 26.0, 24.5, 24.0, 28.5, 22.6], trend: "Markant bedring (-5.9) - lavtrykket har passert" },
+  { navn: "Østfold", dager: [24.0, 24.0, 25.8, 22.6, 25.7, 25.4, 24.6], trend: "Stabilt - lite endring fra i gar" },
+  { navn: "Vestfold", dager: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], trend: "Stabilt - lite endring fra i gar" },
+  { navn: "Akershus", dager: [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], trend: "Stabilt - lite endring fra i gar" },
 ];
 
 // ---- SAMMENLAGT ----
 
 export const FYLKER_SAMMENLAGT = [
-  { navn: "Finnmark", total: 213.7, iDag: 31.9, endringFraIGar: -6.7, plasseringEndring: 0 },
-  { navn: "Nordland", total: 197.0, iDag: 34.2, endringFraIGar: -2.2, plasseringEndring: 0 },
-  { navn: "Oslo", total: 188.1, iDag: 31.1, endringFraIGar: -1.7, plasseringEndring: 0 },
-  { navn: "Troms", total: 182.3, iDag: 29.1, endringFraIGar: -2.5, plasseringEndring: 0 },
-  { navn: "Innlandet", total: 176.1, iDag: 29.9, endringFraIGar: -0.9, plasseringEndring: 0 },
-  { navn: "Agder", total: 172.3, iDag: 29.8, endringFraIGar: 1.7, plasseringEndring: 0 },
-  { navn: "Vestland", total: 168.2, iDag: 32.2, endringFraIGar: 3.8, plasseringEndring: 3 },
-  { navn: "Buskerud", total: 167.8, iDag: 27.4, endringFraIGar: -0.2, plasseringEndring: -1 },
-  { navn: "Trøndelag", total: 164.1, iDag: 27.8, endringFraIGar: -3.6, plasseringEndring: 0 },
-  { navn: "Telemark", total: 163.6, iDag: 26.9, endringFraIGar: 0.7, plasseringEndring: -2 },
-  { navn: "Møre og Romsdal", total: 153.2, iDag: 25.4, endringFraIGar: -2.4, plasseringEndring: 0 },
-  { navn: "Rogaland", total: 151.7, iDag: 28.5, endringFraIGar: 4.5, plasseringEndring: 0 },
-  { navn: "Østfold", total: 147.5, iDag: 25.4, endringFraIGar: -0.3, plasseringEndring: 0 },
+  { navn: "Finnmark", total: 249.4, iDag: 35.7, endringFraIGar: 3.8, plasseringEndring: 0 },
+  { navn: "Nordland", total: 227.2, iDag: 30.2, endringFraIGar: -4.0, plasseringEndring: 0 },
+  { navn: "Oslo", total: 218.4, iDag: 30.3, endringFraIGar: -0.8, plasseringEndring: 0 },
+  { navn: "Troms", total: 212.4, iDag: 30.1, endringFraIGar: 1.0, plasseringEndring: 0 },
+  { navn: "Innlandet", total: 203.6, iDag: 27.5, endringFraIGar: -2.4, plasseringEndring: 0 },
+  { navn: "Agder", total: 196.9, iDag: 24.6, endringFraIGar: -5.2, plasseringEndring: 0 },
+  { navn: "Vestland", total: 194.6, iDag: 26.4, endringFraIGar: -5.8, plasseringEndring: 0 },
+  { navn: "Buskerud", total: 192.9, iDag: 25.1, endringFraIGar: -2.3, plasseringEndring: 0 },
+  { navn: "Trøndelag", total: 191.8, iDag: 27.7, endringFraIGar: -0.1, plasseringEndring: 0 },
+  { navn: "Telemark", total: 187.2, iDag: 23.6, endringFraIGar: -3.3, plasseringEndring: 0 },
+  { navn: "Møre og Romsdal", total: 182.2, iDag: 29.0, endringFraIGar: 3.6, plasseringEndring: 0 },
+  { navn: "Rogaland", total: 174.3, iDag: 22.6, endringFraIGar: -5.9, plasseringEndring: 0 },
+  { navn: "Østfold", total: 172.1, iDag: 24.6, endringFraIGar: -0.8, plasseringEndring: 0 },
   { navn: "Vestfold", total: 0.0, iDag: 0.0, endringFraIGar: 0.0, plasseringEndring: 0 },
   { navn: "Akershus", total: 0.0, iDag: 0.0, endringFraIGar: 0.0, plasseringEndring: 0 },
 ];
 
-// ---- TOPP 5 STASJONER LØRDAG 26.12.2026 ----
+// ---- TOPP 5 STASJONER SØNDAG 27.12.2026 ----
 
 export const STASJONER_PERIODE = [
-  { navn: "E39 STORDABRUA", kommune: "STORD", fylke: "Vestland", ei: 64.9, vindkast: 0, nedbor: 32.9, temp: -0.5, farevarsel: "oransje" },
-  { navn: "JUVVASSHØE", kommune: "LOM", fylke: "Innlandet", ei: 64.8, vindkast: 30.0, nedbor: 0, temp: -4.3, farevarsel: "oransje" },
-  { navn: "MIDTSTOVA", kommune: "ULVIK", fylke: "Vestland", ei: 64.6, vindkast: 14.1, nedbor: 32.1, temp: 0.0, farevarsel: "oransje" },
-  { navn: "HAUKELISETER TESTFELT", kommune: "VINJE", fylke: "Telemark", ei: 64.5, vindkast: 13.5, nedbor: 28.7, temp: 1.1, farevarsel: "oransje" },
-  { navn: "FINSEVATN", kommune: "ULVIK", fylke: "Vestland", ei: 62.9, vindkast: 18.1, nedbor: 14.6, temp: 0.5, farevarsel: "oransje" },
+  { navn: "GJEMNES - REINSFJELLET", kommune: "GJEMNES", fylke: "Møre og Romsdal", ei: 63.8, vindkast: 25.6, nedbor: 0, temp: -1.8, farevarsel: "oransje" },
+  { navn: "RASSEGALVARRI", kommune: "KAUTOKEINO", fylke: "Finnmark", ei: 63.2, vindkast: 42.2, nedbor: 0, temp: -8.2, farevarsel: "oransje" },
+  { navn: "JUVVASSHØE", kommune: "LOM", fylke: "Innlandet", ei: 62.7, vindkast: 22.7, nedbor: 0, temp: -7.0, farevarsel: "oransje" },
+  { navn: "FV65 BYE", kommune: "ORKLAND", fylke: "Trøndelag", ei: 62.7, vindkast: 0, nedbor: 0.6, temp: -39.7, farevarsel: "oransje" },
+  { navn: "ROGNSUNDET", kommune: "ALTA", fylke: "Finnmark", ei: 60.3, vindkast: 19.5, nedbor: 0, temp: -1.3, farevarsel: "oransje" },
 ];
 
 // ---- UKENS TOPP 5 STASJONER (sammenlagt) ----
@@ -79,56 +79,56 @@ export const STASJONER_UKE = [
     navn: "RASSEGALVARRI",
     kommune: "KAUTOKEINO",
     fylke: "Finnmark",
-    totalEi: 358.1,
+    totalEi: 421.3,
     gustMax: 51.3,
     precipTotal: 0,
-    tempMin: -8.0,
-    dager: [57.6, 40.0, 66.3, 66.9, 73.3, 54.0, 0],
-    beskrivelse: "Jevnt darlig vaer sa langt denne uka med snitt 60 EI per dag. Toppdag Fre med 73.3 EI. Kraftige vindkast opp til 51.3 m/s. Bitende kulde ned til -8.0 grader C."
+    tempMin: -8.2,
+    dager: [57.6, 40.0, 66.3, 66.9, 73.3, 54.0, 63.2],
+    beskrivelse: "Ekstremt vaer hele uken med snitt 60 EI per dag. Toppdag Fre med 73.3 EI. Kraftige vindkast opp til 51.3 m/s. Bitende kulde ned til -8.2 grader C."
   },
   {
     navn: "JUVVASSHØE",
     kommune: "LOM",
     fylke: "Innlandet",
-    totalEi: 331.6,
+    totalEi: 394.3,
     gustMax: 37.7,
     precipTotal: 0,
     tempMin: -7.3,
-    dager: [41.0, 55.8, 59.7, 40.6, 69.7, 64.8, 0],
-    beskrivelse: "Jevnt darlig vaer sa langt denne uka med snitt 55 EI per dag. Toppdag Fre med 69.7 EI. Kraftige vindkast opp til 37.7 m/s. Bitende kulde ned til -7.3 grader C."
-  },
-  {
-    navn: "FOLGEFONNA SKISENTER TOPP",
-    kommune: "ULLENSVANG",
-    fylke: "Vestland",
-    totalEi: 330.8,
-    gustMax: 28.8,
-    precipTotal: 0,
-    tempMin: -3.0,
-    dager: [37.2, 74.7, 64.3, 45.9, 48.1, 60.6, 0],
-    beskrivelse: "Jevnt darlig vaer sa langt denne uka med snitt 55 EI per dag. Toppdag Tir med 74.7 EI. Kraftige vindkast opp til 28.8 m/s."
-  },
-  {
-    navn: "KLEVAVATNET",
-    kommune: "AURLAND",
-    fylke: "Vestland",
-    totalEi: 327.8,
-    gustMax: 15.7,
-    precipTotal: 32.0,
-    tempMin: -0.9,
-    dager: [48.5, 58.3, 55.2, 52.9, 53.6, 59.3, 0],
-    beskrivelse: "Jevnt darlig vaer sa langt denne uka med snitt 55 EI per dag. Toppdag Lør med 59.3 EI. Mye nedbor med totalt 32.0 mm."
+    dager: [41.0, 55.8, 59.7, 40.6, 69.7, 64.8, 62.7],
+    beskrivelse: "Jevnt darlig vaer hele uken med snitt 56 EI per dag. Toppdag Fre med 69.7 EI. Kraftige vindkast opp til 37.7 m/s. Bitende kulde ned til -7.3 grader C."
   },
   {
     navn: "ISKORAS II",
     kommune: "KARASJOK",
     fylke: "Finnmark",
-    totalEi: 324.2,
+    totalEi: 378.3,
     gustMax: 24.0,
     precipTotal: 0,
     tempMin: -8.1,
-    dager: [53.2, 43.6, 70.3, 49.2, 59.3, 48.6, 0],
-    beskrivelse: "Jevnt darlig vaer sa langt denne uka med snitt 54 EI per dag. Toppdag Ons med 70.3 EI. Bitende kulde ned til -8.1 grader C."
+    dager: [53.2, 43.6, 70.3, 49.2, 59.3, 48.6, 54.1],
+    beskrivelse: "Jevnt darlig vaer hele uken med snitt 54 EI per dag. Toppdag Ons med 70.3 EI. Bitende kulde ned til -8.1 grader C."
+  },
+  {
+    navn: "VARDØ LUFTHAVN - DOMEN",
+    kommune: "VARDØ",
+    fylke: "Finnmark",
+    totalEi: 376.8,
+    gustMax: 26.9,
+    precipTotal: 0,
+    tempMin: 0,
+    dager: [68.8, 54.9, 59.3, 38.0, 44.8, 51.0, 60.0],
+    beskrivelse: "Jevnt darlig vaer hele uken med snitt 54 EI per dag. Toppdag Man med 68.8 EI. Kraftige vindkast opp til 26.9 m/s."
+  },
+  {
+    navn: "FOLGEFONNA SKISENTER TOPP",
+    kommune: "ULLENSVANG",
+    fylke: "Vestland",
+    totalEi: 373.0,
+    gustMax: 28.8,
+    precipTotal: 0,
+    tempMin: -4.2,
+    dager: [37.2, 74.7, 64.3, 45.9, 48.1, 60.6, 42.2],
+    beskrivelse: "Jevnt darlig vaer hele uken med snitt 53 EI per dag. Toppdag Tir med 74.7 EI. Kraftige vindkast opp til 28.8 m/s."
   },
 ];
 
@@ -137,7 +137,7 @@ export const STASJONER_UKE = [
 export const TRONSKIFTE = {
   aktiv: false,
   tittel: "FINNMARK LEDER!",
-  beskrivelse: "Finnmark leder sammenlagt med 213.7 poeng - 16.7 poeng foran Nordland (197.0).",
+  beskrivelse: "Finnmark leder sammenlagt med 249.4 poeng - 22.2 poeng foran Nordland (227.2).",
   gammelLeder: "Finnmark",
   nyLeder: "Finnmark",
 };
@@ -145,10 +145,10 @@ export const TRONSKIFTE = {
 // ---- DAGENS LEDER ----
 
 export const DAGENS_LEDER = {
-  fylke: "Nordland",
-  ei: 34.2,
-  temp: -0.5,
-  nedbor: 32.9,
+  fylke: "Finnmark",
+  ei: 35.7,
+  temp: -8.2,
+  nedbor: 0,
 };
 
 // ---- AKTUELL UKE / SIST FULLFORTE UKE ----
@@ -157,11 +157,11 @@ export const AKTUELL_UKE = {
   ukeId: "2026-W52",
   uke: "Uke 52",
   fraDato: "2026-12-21",
-  tilDato: "2026-12-26",
-  periode: "21.12 - 26.12.2026 (6 dager)",
-  dagerRegistrert: 6,
+  tilDato: "2026-12-27",
+  periode: "21.12 - 27.12.2026 (7 dager)",
+  dagerRegistrert: 7,
   versteFylke: "Finnmark",
-  versteFylkeScore: 213.7,
+  versteFylkeScore: 249.4,
 };
 
 // ---- ARKIV (fullforte uker) ----
